@@ -1,0 +1,1 @@
+<a target="_blank" title="facebook.com" href="http://kerjaonlinedaridapur.blogspot.com/p/tukar-link.html" rel="dofollow"><img style="width: 121px; height: 35px;" alt="TOP AUTO BACKLINK PR5" src="https://sites.google.com/site/kerjaonlinedaridapur/kerja-online/backlink%20ku.gif" border="0"/></a>
